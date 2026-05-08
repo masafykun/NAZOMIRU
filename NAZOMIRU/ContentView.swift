@@ -1,24 +1,25 @@
-//
-//  ContentView.swift
-//  NAZOMIRU
-//
-//  Created by 鈴木聖人 on 2026/05/08.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            Tab("ホーム", systemImage: "person.circle.fill") {
+                ProfileView()
+            }
+            Tab("ナゾを解く", systemImage: "questionmark.bubble.fill") {
+                PlayView()
+            }
+            Tab("ランキング", systemImage: "chart.bar.fill") {
+                RankingView()
+            }
+            Tab("ナゾを投稿", systemImage: "pencil.and.list.clipboard") {
+                CreateMysteryView()
+            }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .environment(UserStore())
 }
