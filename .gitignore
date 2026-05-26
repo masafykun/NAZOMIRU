@@ -22,3 +22,11 @@ Podfile.lock
 
 # macOS
 .DS_Store
+
+# Claude Code (AI agent local context — never publish)
+CLAUDE.md
+BUILD_LOG.md
+.claude/
+
+# Local code-signing config (contains Apple Developer Team ID)
+DevTeam.xcconfig
